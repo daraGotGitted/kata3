@@ -39,8 +39,8 @@ com.google.code.gson 2.15.0<br>
 ## Enlace al vídeo explicativo de máximo 7 minutos
 
 ## Descripción breve de cómo se repitió la kata
-Rep-1: Implementación de soporte a distintos idiomas por parte de la API.
-Rep-2: Reducción de la clase Fact
-Rep-3: Filtro por longitud para el método getFacts
+Rep-1: Implementación de soporte a distintos idiomas por parte de la API.<br>
+Rep-2: Reducción de la clase Fact<br>
+Rep-3: Filtro por longitud para el método getFacts<br>
 
 ## Evidencias de verificación o pruebas realizadas
