@@ -6,8 +6,8 @@ El objetivo de esta kata consiste en consumir un servicio API y tratar peticione
 ## Dependencias y versión de JDK
 JDK Version 27
 
-org.json version 20260814
-com.google.code.gson version 2.15.0
+org.json 20260814<br>
+com.google.code.gson 2.15.0<br>
 
 ## Estructura de la entrega y clases principales
 ```
