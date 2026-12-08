@@ -3,6 +3,9 @@
 ## Objetivo de la entrega
 El objetivo de esta kata consiste en consumir un servicio API y tratar peticiones con JSON.
 
+## Cómo compilar y ejecutar
+Compilar y ejecutar desde entorno Idea Intellij.
+
 ## Dependencias y versión de JDK
 JDK Version 27
 
