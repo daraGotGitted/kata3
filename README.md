@@ -47,3 +47,16 @@ Rep-2: Reducción de la clase Fact<br>
 Rep-3: Filtro por longitud para el método getFacts<br>
 
 ## Evidencias de verificación o pruebas realizadas
+
+Resultado de ejecución
+
+```
+[
+  {
+    "id": 4,
+    "fact": "One in every 9000 people is an albino."
+  }
+]
+Random fact: You spend 7 years of your life in the bathroom. 
+Fact of the day: In den 1970er Jahren gehörten Bierflaschen zur Ausstattung von Spielzeug-Sets mit Bauarbeitern der Marke Playmobil 
+```
