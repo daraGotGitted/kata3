@@ -30,11 +30,14 @@ public class FactManager {
                 .build();
 
         HttpResponse<String> res = c.send(r, HttpResponse.BodyHandlers.ofString());
+
         Gson gson = new Gson();
         return gson.fromJson(res.body(), Fact.class);
     }
 
     public static String getFacts(enumType type, enumLanguage lang, int number) throws IOException, InterruptedException {
+        int maxChars = 40;
+
         JsonArray fArray = new JsonArray();
         for(int i = 0; i<number; i++) {
             JsonObject obj = new JsonObject();
@@ -42,7 +45,14 @@ public class FactManager {
             obj.addProperty("fact", getFact(type, lang).text());
             fArray.add(obj);
         }
+
+        JsonArray filteredArray = fArray.asList().stream()
+                .map(JsonElement::getAsJsonObject)
+                .filter(obj -> obj.has("fact") && !obj.get("fact").isJsonNull())
+                .filter(obj -> obj.get("fact").getAsString().length() <= maxChars)
+                .collect(JsonArray::new, JsonArray::add, JsonArray::addAll);
+
         Gson gson = new GsonBuilder().setPrettyPrinting().create();
-        return gson.toJson(fArray);
+        return gson.toJson(filteredArray);
     }
 }
